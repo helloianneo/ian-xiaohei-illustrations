@@ -250,9 +250,10 @@ ian-xiaohei-illustrations/
 
 GitHub 万星、Dribbble 万粉，用 AI 做好玩的东西，探索 AI + 自由。
 
-- 网站：[ianneo.xyz](https://www.ianneo.xyz)
+- 个站：[ianneo.xyz](https://ianneo.xyz)
 - X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
 - GitHub：[helloianneo](https://github.com/helloianneo)
+- Design Engineer Notes 课程：[denotes.dev](https://denotes.dev)
 - Indie Builders 社群：[ianneo.xyz/ib](https://ianneo.xyz/ib)
 
 交流合作加我微信，备注来意：
